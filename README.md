@@ -18,6 +18,8 @@ omarchy theme install https://github.com/macsoundsolutions/omarchy-bathyal-art-d
 
 The silent 1080p animation runs at 24 fps. The 10-second opening plays once with intros enabled. On AC power the full 30-second scene repeats. On battery the matching frame keeps the skyline visible. No separate player, scripts or startup hooks are required.
 
+[Original 83.5 MiB loop](https://github.com/macsoundsolutions/omarchy-bathyal-art-deco-theme/raw/868a6d5be3ba454874e04268acc3d06ed1d27593/backgrounds/loops/1-city.mp4) · Both encodes use the same 720 rendered frames. The installed version is encoded to fit the Marketplace file limit.
+
 ## Switch or remove
 
 Press Super + Ctrl + T to choose another theme. Select Bathyal Art Deco again to return. To uninstall, switch away first and run `omarchy theme remove bathyal-art-deco`.
