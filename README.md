@@ -4,7 +4,7 @@ Created by Lance McVickar / Mac Sound Solutions Inc., designed and developed in 
 [Mac Sound Solutions on YouTube](https://www.youtube.com/channel/UCR30L3xMivkmqBv2tpLNfZQ)
 
 
-![Bathyal Art Deco showing code, system stats, a terminal and files](preview.png)
+![Bathyal Art Deco on Omarchy with a whale and octopus above btop and fastfetch](preview.png)
 
 A bubble opens onto a submerged city. Shafts of light move across gold towers as a whale, schools of fish and an octopus pass over the reef. The dark teal palette pairs sea glass text with amber highlights.
 
@@ -24,6 +24,10 @@ The silent 1080p animation runs at 24 fps. The 10-second opening plays once with
 
 Press Super + Ctrl + T to choose another theme. Select Bathyal Art Deco again to return. To uninstall, switch away first and run `omarchy theme remove bathyal-art-deco`.
 
+## Palette illustration
+
+![Bathyal Art Deco four-panel palette illustration](docs/four-panel.png)
+
 ## Credits and permissions
 
-The city was generated from a text prompt with OpenAI image generation. The marine life, lighting and water effects were animated in code. The four-pane preview illustrates the theme palette. See LICENSE for distribution terms.
+The city was generated from a text prompt with OpenAI image generation. The marine life, lighting and water effects were animated in code. The 4K screenshot shows the theme running on Omarchy. The separate four-panel illustration shows the palette. See LICENSE for distribution terms.
